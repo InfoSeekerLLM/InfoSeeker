@@ -1,0 +1,41 @@
+{
+    "swap": false,
+    "inventory": "green",
+    "stacks": [
+        {
+            "label": "a",
+            "blocks": [
+                "blue"
+            ]
+        },
+        {
+            "label": "b",
+            "blocks": []
+        },
+        {
+            "label": "c",
+            "blocks": [
+                "red"
+            ]
+        }
+    ],
+    "task": [
+        {
+            "label": "a",
+            "blocks": [
+                "blue"
+            ]
+        },
+        {
+            "label": "b",
+            "blocks": []
+        },
+        {
+            "label": "c",
+            "blocks": [
+                "green",
+                "red"
+            ]
+        }
+    ]
+}

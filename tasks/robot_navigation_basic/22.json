@@ -1,0 +1,13 @@
+{
+    "inerita": false,
+    "lr_swap": false,
+    "fb_swap": false,
+    "goal": [
+        0,
+        2
+    ],
+    "ball": [
+        -2,
+        -1
+    ]
+}

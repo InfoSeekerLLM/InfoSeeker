@@ -1,0 +1,72 @@
+{
+    "swap": false,
+    "inventory": null,
+    "stacks": [
+        {
+            "label": "a",
+            "blocks": []
+        },
+        {
+            "label": "b",
+            "blocks": [
+                "red"
+            ]
+        },
+        {
+            "label": "c",
+            "blocks": [
+                "black"
+            ]
+        },
+        {
+            "label": "d",
+            "blocks": [
+                "green"
+            ]
+        },
+        {
+            "label": "e",
+            "blocks": [
+                "white"
+            ]
+        },
+        {
+            "label": "f",
+            "blocks": [
+                "blue"
+            ]
+        }
+    ],
+    "task": [
+        {
+            "label": "a",
+            "blocks": [
+                "green",
+                "white",
+                "red",
+                "blue",
+                "black"
+            ]
+        },
+        {
+            "label": "b",
+            "blocks": []
+        },
+        {
+            "label": "c",
+            "blocks": []
+        },
+        {
+            "label": "d",
+            "blocks": []
+        },
+        {
+            "label": "e",
+            "blocks": []
+        },
+        {
+            "label": "f",
+            "blocks": []
+        }
+    ]
+}

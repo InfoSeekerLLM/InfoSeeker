@@ -1,0 +1,66 @@
+{
+    "task": {
+        "color": "maroon",
+        "container": "b",
+        "volume": 1
+    },
+    "tubes": [
+        {
+            "label": "red",
+            "rgb": [
+                255,
+                255,
+                0
+            ],
+            "volume": 100
+        },
+        {
+            "label": "blue",
+            "rgb": [
+                255,
+                255,
+                255
+            ],
+            "volume": 100
+        },
+        {
+            "label": "yellow",
+            "rgb": [
+                0,
+                0,
+                0
+            ],
+            "volume": 100
+        },
+        {
+            "label": "white",
+            "rgb": [
+                255,
+                0,
+                0
+            ],
+            "volume": 100
+        },
+        {
+            "label": "black",
+            "rgb": [
+                0,
+                0,
+                255
+            ],
+            "volume": 100
+        }
+    ],
+    "containers": [
+        {
+            "label": "a",
+            "rgb": null,
+            "volume": 0
+        },
+        {
+            "label": "b",
+            "rgb": null,
+            "volume": 0
+        }
+    ]
+}

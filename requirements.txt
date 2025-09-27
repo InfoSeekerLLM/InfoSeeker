@@ -1,0 +1,7 @@
+google-genai
+openai
+numpy
+argparse
+matplotlib
+pymixbox
+webcolors
